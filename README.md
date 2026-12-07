@@ -9,7 +9,8 @@ Each article has its own directory. The code is small on purpose: enough to show
 | Part | Article | Code |
 |------|---------|------|
 | 1 | [You Shipped an AI Feature. Now What?](https://levelup.gitconnected.com/ai-in-production-the-four-failure-modes-nobody-warned-you-about-ae4a59593511) | [`part-01-you-shipped-now-what/`](part-01-you-shipped-now-what/): non-determinism demo, cost surprise calculator, a first eval script |
-| 2 | Evals Are Your New Unit Tests *(coming soon)* | [`part-02-evals-are-your-new-unit-tests/`](part-02-evals-are-your-new-unit-tests/): JSONL eval cases, per-category pass rates, baseline regression gate, judge-based scorer |
+| 2 | [Evals Are Your New Unit Tests](https://the-architect-ds.medium.com/llm-evaluation-why-evals-are-your-new-unit-tests-in-production-ef3c3f63e6a7) | [`part-02-evals-are-your-new-unit-tests/`](part-02-evals-are-your-new-unit-tests/): JSONL eval cases, per-category pass rates, baseline regression gate, judge-based scorer |
+| 3 | Observability for Non-Deterministic Systems *(coming soon)* | [`part-03-observability-nondeterministic-systems/`](part-03-observability-nondeterministic-systems/): structured request logs, pipeline spans, sampling policy, quality alerts, silent-degradation demo |
 
 Later parts are added as the articles publish.
 
