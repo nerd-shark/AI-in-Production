@@ -1,0 +1,8 @@
+{
+  "_note": "ILLUSTRATIVE numbers for the demo, not any provider's price list. Replace with current prices from your provider's pricing page before using the output for a decision.",
+  "models": [
+    {"name": "frontier-large", "tier": 1, "input_per_m": 5.00, "output_per_m": 15.00, "context_window": 128000},
+    {"name": "mid-small", "tier": 2, "input_per_m": 0.20, "output_per_m": 0.80, "context_window": 128000},
+    {"name": "small-fast", "tier": 3, "input_per_m": 0.05, "output_per_m": 0.10, "context_window": 8000}
+  ]
+}

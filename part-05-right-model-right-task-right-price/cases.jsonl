@@ -1,0 +1,12 @@
+{"id": "route-1", "task": "routing", "input": "Where is my order 8841?", "expected_keyword": "orders"}
+{"id": "route-2", "task": "routing", "input": "I was charged twice this month", "expected_keyword": "billing"}
+{"id": "route-3", "task": "routing", "input": "The app crashes when I open settings", "expected_keyword": "technical"}
+{"id": "class-1", "task": "classification", "input": "I want to cancel my subscription", "expected_keyword": "cancel"}
+{"id": "class-2", "task": "classification", "input": "This is the third time it broke, I am furious", "expected_keyword": "negative"}
+{"id": "class-3", "task": "classification", "input": "Thanks, that fixed it", "expected_keyword": "positive"}
+{"id": "extract-1", "task": "extraction", "input": "Order 8841 shipped on 2026-03-02 to Lisbon", "expected_keyword": "8841"}
+{"id": "extract-2", "task": "extraction", "input": "Invoice INV-2207 is due 2026-04-15", "expected_keyword": "INV-2207"}
+{"id": "format-1", "task": "formatting", "input": "{\"status\": \"shipped\", \"eta_days\": 2}", "expected_keyword": "2 days"}
+{"id": "format-2", "task": "formatting", "input": "{\"status\": \"delayed\", \"eta_days\": 5}", "expected_keyword": "delayed"}
+{"id": "reason-1", "task": "reasoning", "input": "Customer paid on the 3rd, was charged again on the 9th, refund policy is 7 days. Which charge is refundable and why?", "expected_keyword": "second charge"}
+{"id": "reason-2", "task": "reasoning", "input": "Three contracts disagree on the notice period. Which clause governs?", "expected_keyword": "most recent"}
